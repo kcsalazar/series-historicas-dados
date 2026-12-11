@@ -2,15 +2,6 @@
 
 Programa em C que carrega o histórico de concursos da Mega Sena a partir de um arquivo CSV e responde a perguntas sobre esses dados.
 
-## Origem do trabalho
-
-- **Disciplina:** Estrutura de Dados I A (203662)
-- **Curso:** Engenharia de Computação — UEPG
-- **Ano:** 2025
-- **Atividade:** “Séries históricas de dados”, do Google Classroom, entregue em 7 de junho de 2025 com nota 100/100. A atividade pedia definir um TAD para uma série histórica de dados, definir perguntas específicas sobre ela e implementar as consultas.
-- **Autoria:** trabalho individual, conforme indicado na atividade.
-- **Arquivo original:** `Série Históricas de Dados.c` (nome sem acento neste repositório: `series-historicas-dados.c`).
-
 ## Linguagem e ferramentas
 
 - **Linguagem:** C
@@ -29,15 +20,3 @@ Programa em C que carrega o histórico de concursos da Mega Sena a partir de um 
   5. Dezena com maior intervalo sem sair (concursos desde a última aparição).
   6. Quantidade de concursos por mês.
 
-## Como executar
-
-O programa espera um arquivo `mega_sena.csv` no mesmo diretório, com cabeçalho e linhas no formato `concurso;data;dezena1;dezena2;dezena3;dezena4;dezena5;dezena6`.
-
-```bash
-gcc series-historicas-dados.c -o series-historicas-dados
-./series-historicas-dados
-```
-
-## Observação
-
-O arquivo publicado aqui corresponde ao arquivo entregue no Classroom. O arquivo original não tinha comentários, portanto não houve alteração de conteúdo.
